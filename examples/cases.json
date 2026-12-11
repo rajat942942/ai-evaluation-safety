@@ -1,0 +1,8 @@
+[
+  {
+    "question": "What is the fictional service's support window?",
+    "answer": "The fictional service is open from 9 to 5.",
+    "contexts": ["Synthetic policy: service support is available from 9 to 5."],
+    "reference": "Support is available from 9 to 5."
+  }
+]

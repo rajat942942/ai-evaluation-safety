@@ -1,0 +1,12 @@
+description: Provider-independent prompt format check; no external model provider.
+prompts:
+  - file://prompts/answer.txt
+providers:
+  - echo
+tests:
+  - vars:
+      question: "Synthetic policy hours?"
+      context: "Synthetic policy: 9 to 5."
+    assert:
+      - type: contains
+        value: context
