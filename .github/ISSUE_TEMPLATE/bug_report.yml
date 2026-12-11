@@ -1,0 +1,31 @@
+name: Bug report
+description: Report an offline test or optional integration issue.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include exact command, tool/version, synthetic input, and observed output. Redact secrets and personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: integration
+    attributes:
+      label: Affected component
+      options:
+        - Offline validation
+        - Ragas
+        - Promptfoo
+        - Presidio
+        - DeepEval
+        - Documentation
+    validations:
+      required: true
